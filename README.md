@@ -21,8 +21,8 @@
 ## 📊 GitHub 动态
 
 <p align="center">
-  <img width="54%" alt="GitHub 统计" src="https://github-readme-stats.vercel.app/api?username=zhumengyu313&amp;show_icons=true&amp;hide_title=true&amp;hide_border=true&amp;locale=cn&amp;bg_color=0,FDA4AF,FDBA74,FDE68A,BEF264&amp;text_color=172033&amp;icon_color=4338CA&amp;ring_color=4338CA" />
-  <img width="41%" alt="仓库语言分布" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zhumengyu313&amp;layout=compact&amp;hide_border=true&amp;locale=cn&amp;bg_color=0,BEF264,86EFAC,67E8F9,93C5FD,C4B5FD,F0ABFC&amp;title_color=172033&amp;text_color=172033" />
+  <img width="54%" alt="GitHub 统计" src="https://github.com/zhumengyu313/skill-ark/blob/main/docs/screenshots/01-skills-matrix.png?raw=true" />
+ 
 </p>
 
 ![GitHub 贡献趋势](https://github-readme-activity-graph.vercel.app/graph?username=zhumengyu313&theme=github-dark&hide_border=true&color=FDE68A&line=67E8F9&point=F0ABFC&area=true)
